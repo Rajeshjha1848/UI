@@ -1,0 +1,57 @@
+  .sidebar {
+      min-height: 100vh;
+      background-color: #2f5373;
+      color: white;
+      padding-top: 20px;
+  }
+
+  .sidebar a {
+      color: white;
+      display: block;
+      padding: 12px 20px;
+      margin-bottom: 5px;
+      text-decoration: none;
+      border-radius: 6px;
+  }
+
+  .sidebar a:hover,
+  .sidebar .active {
+      background-color: #3f6d99;
+  }
+
+  .content-wrapper {
+      padding: 25px;
+  }
+
+  .section-box {
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  }
+
+  .table thead th {
+      background-color: #2f5373;
+      color: #fff;
+      vertical-align: middle;
+  }
+
+  .footer {
+      font-size: 14px;
+      padding: 12px;
+      background: #2f5373;
+      color: white;
+      text-align: center;
+  }
+
+  #Search-Button,
+  #Detail-Button {
+      background-color: #2f5373;
+      color: white
+  }
+
+
+  #ExpenseClaims,
+  #ExpenseReimbursement {
+      color: #2f5373;
+  }

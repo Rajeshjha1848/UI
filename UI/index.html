@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Reimbursement</title>
+    <link rel="stylesheet" href="bootstrap-5.0.2-dist/bootstrap-5.0.2-dist/css/bootstrap.min.css" />
+
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-2 sidebar d-none d-md-block" >
+                <h5 class="text-center mb-4">CalBio BMS</h5>
+
+                <a href="#">Home</a>
+                <a href="#">Expenses</a>
+                <a href="#" class="active">Approver</a>
+                <a href="#">Accounts</a>
+            </div>
+            <div class="col-lg-10 col-md-10 col-12 content-wrapper">
+
+                <h2 id="ExpenseReimbursement" class="fw-bold mb-4">Expense Reimbursement</h2>
+
+                <div class="section-box">
+
+                    <h4 id="ExpenseClaims" class="mb-4">Expense Claims</h4>
+                    <div class="row mb-4">
+                        <div class="col-md-3">
+                            <label class="form-label">Company</label>
+                            <select class="form-select">
+                                <option>Select</option>
+                            </select>
+                        </div>
+
+                        <div class="col-md-3">
+                            <label class="form-label">Status</label>
+                            <select class="form-select">
+                                <option>Select</option>
+                            </select>
+                        </div>
+
+                        <div class="col-md-3">
+                            <label class="form-label">From Date</label>
+                            <input type="text" placeholder="From Date" class="form-control">
+                        </div>
+
+                        <div class="col-md-3">
+                            <label class="form-label">To Date</label>
+                            <input type="text" placeholder="To Date" class="form-control">
+                        </div>
+                    </div>
+                    <div class="mb-3 text-end">
+                        <button  id="Search-Button"> Search</button>
+                        <button id="Detail-Button">Detail</button>
+                    </div>
+
+
+                    <div class="table-responsive">
+                        <table class="table table-bordered align-middle">
+                            <thead>
+                                <tr>
+                                    <th style="width: 40px;"><input type="checkbox"></th>
+                                    <th>Expense Header</th>
+                                    <th>Company</th>
+                                    <th>Claim Date</th>
+                                    <th>Amount (USD)</th>
+                                    <th>Approver 1</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+                                <tr>
+                                    <td><input type="checkbox"></td>
+                                    <td>expense test three pm</td>
+                                    <td>California Bioenergy OpCo</td>
+                                    <td>02-19-2025</td>
+                                    <td>$120</td>
+                                    <td>Under Review</td>
+                                </tr>
+
+                                <tr>
+                                    <td><input type="checkbox"></td>
+                                    <td>Dessfdddde</td>
+                                    <td>CalbioGas Tranche I LLC</td>
+                                    <td>02-18-2025</td>
+                                    <td>$1,611.12</td>
+                                    <td>Under Review</td>
+                                </tr>
+
+                                <tr>
+                                    <td><input type="checkbox"></td>
+                                    <td>Dessfdddde</td>
+                                    <td>California Bioenergy OpCo</td>
+                                    <td>02-18-2025</td>
+                                    <td>$861.11</td>
+                                    <td>Under Review</td>
+                                </tr>
+
+                                <tr>
+                                    <td><input type="checkbox"></td>
+                                    <td>Dessfdddde</td>
+                                    <td>Calbio Hilmar LLC</td>
+                                    <td>02-18-2025</td>
+                                    <td>$1,305.55</td>
+                                    <td>Under Review</td>
+                                </tr>
+
+                                <tr>
+                                    <td><input type="checkbox"></td>
+                                    <td>Dessfdddde</td>
+                                    <td>CalBioGas III LLC</td>
+                                    <td>02-18-2025</td>
+                                    <td>$222.22</td>
+                                    <td>Under Review</td>
+                                </tr>
+
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="footer mt-4">
+                    © 2024 – Expense Reimbursement – Privacy | Version 8.13.0
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <script src="js/jquery.min.js"></script>
+    <script src="bootstrap-5.0.2-dist/bootstrap-5.0.2-dist/js/bootstrap.min.js"></script>
+</body>
+
+</html>

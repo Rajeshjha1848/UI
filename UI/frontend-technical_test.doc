@@ -1,0 +1,31 @@
+Frontend Test 
+
+1. User Management System with API Integration and Local Data Storage
+	Acceptance Criteria:
+		a. API Integration:
+			- The application should connect to a specified external 				API to fetch user data.
+			- The API should return user data in JSON format, 					including fields such as OrderID,OrderID,Name, 				Email, and City.
+			
+			url : https://preview.keenthemes.com/api/datatables.php
+			method : GET
+
+		b. Local Data Storage:
+			- The application should store the fetched user data in 				a local storage.
+			- The data should be stored in a structured format to 				allow for easy retrieval and manipulation.
+		c. Display Data in Table Format:
+			- The application should display the stored user data in 				a responsive table format.
+			- The table should include columns for 							OrderID,OrderID,Name, Email, and City.
+			- The table should support pagination if the number of 				records exceeds a certain limit (e.g., 10 records 				per page).
+		d. CRUD Operations:
+			Create:
+- Users should be able to add new user records through a form.
+- Upon submission, the new record should be stored in the local database and reflected in the table.
+			Read:
+- Users should be able to view all stored user records in the table.
+- Users should be able to search/filter records by name or email.
+			Update:
+- Users should be able to edit existing user records by clicking an "Edit" button next to each record.
+- Changes should be saved to the local database and updated in the table.
+			Delete:
+- Users should be able to delete user records by clicking a "Delete" button next to each record.
+- Deleted records should be removed from the local database and the table should refresh to reflect the changes.
